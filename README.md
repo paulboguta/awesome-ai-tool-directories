@@ -50,6 +50,7 @@ AI tool directories exploded in 2023–2025. Some now drive serious traffic to A
 - **[Easy With AI](https://easywithai.com)** · DA 27 · dofollow · free
 - **[AI Scout](https://aiscout.net)** · DA 25 · dofollow · free
 - **[AI Tool Hunt](https://www.aitoolhunt.com)** · DA 24 · dofollow · free
+- **[UsefulShelf](https://usefulshelf.co)** · conditional dofollow · free + paid tier — Reviewed directory of useful apps, AI tools, and websites; dofollow review-page link with verified badge or $9 one-time Featured.
 
 ## How to Submit Efficiently
 
